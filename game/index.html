@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON SWARM — a neon wave shooter</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05020c;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: monospace, sans-serif;
+  }
+  #stage {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    display: block;
+    background: #070312;
+    box-shadow: 0 0 60px rgba(55, 230, 255, 0.18);
+  }
+  #hint {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 10px;
+    text-align: center;
+    color: #5f7396;
+    font-size: 12px;
+    letter-spacing: 1px;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+  <canvas id="stage" width="1280" height="800"></canvas>
+  <div id="hint">ARROWS / WASD OR MOUSE TO STEER &nbsp;·&nbsp; SPACE OR CLICK TO FIRE &nbsp;·&nbsp; M TO MUTE</div>
+  <script type="module" src="./src/boot.js"></script>
+</body>
+</html>
